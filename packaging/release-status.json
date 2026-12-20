@@ -2,7 +2,7 @@
   "stage": "I07-local-candidate",
   "product_name": "Human-workflow-v0.0.7",
   "public_author": null,
-  "license": "Apache-2.0",
+  "license": null,
   "release_version": null,
   "public_release_ready": false,
   "installable_plugin_built": true,
@@ -52,10 +52,10 @@
     "public_release": false
   },
   "licensing": {
-    "policy_date": "2026-10-27",
-    "license": "Apache-2.0",
+    "policy_date": "2026-12-20",
+    "license": null,
     "scope": "Publisher-controlled plugin material to the extent the publisher may license it; third-party rights/notices preserved",
-    "commercial_use": "Permitted under Apache-2.0 without a separate paid grant or seat restriction",
+    "commercial_use": "No permission granted by a current public project license",
     "commercial_sales_open": false,
     "rights_audit": "not performed",
     "runtime_enforcement": "none"
@@ -101,7 +101,8 @@
       }
     }
   ],
-  "local_validation": {
+  "candidate_identity_migration_tested": false,
+  "historical_candidate_validation": {
     "package_name": "human-workflow",
     "package_version": "0.0.7",
     "status": "passed: changed-candidate mechanical tests",
@@ -123,5 +124,7 @@
     "targeted_privacy_audit": "not assessed: no owner-supplied private marker configuration",
     "deterministic_builds": "passed: changed-candidate regression suite; final repeat receipts recorded outside payload"
   },
-  "candidate_identity_migration_tested": false
+  "local_validation": {
+    "status": "See current CI or test results; prior validation above predates the license change."
+  }
 }

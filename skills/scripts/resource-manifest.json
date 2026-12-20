@@ -7,7 +7,7 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
     "agent_journal.py": {

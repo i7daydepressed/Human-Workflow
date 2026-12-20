@@ -8,7 +8,7 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
     "../SKILL.md": {
@@ -22,10 +22,6 @@
     "../agents/openai.yaml": {
       "source": "skills/work-journal-ru/agents/openai.yaml",
       "sha256": "ab68a23d47584f7076df0889c80124ddce9ad732685f0105394321eb489629f6"
-    },
-    "LICENSE": {
-      "source": "skills/work-journal-ru/resources/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "../README.md": {
       "source": "skills/work-journal-ru/README.md",

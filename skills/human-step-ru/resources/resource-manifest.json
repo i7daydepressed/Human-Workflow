@@ -8,7 +8,7 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
     "../SKILL.md": {
@@ -63,10 +63,6 @@
       "source": "skills/human-step-ru/references/storage.md",
       "sha256": "06bd0ea134a1f438888218c677876803a3ed3a91d477e34eeaabf5d58692f5f4"
     },
-    "LICENSE": {
-      "source": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
     "assets/word/base.docx": {
       "source": "shared/assets/word/base.docx",
       "sha256": "5c021525adacd92134feef244ef6ec1576e55484ee50d5316087612374a5ba61"
@@ -81,23 +77,23 @@
     },
     "docs/claude-preview.ru.md": {
       "source": "docs/claude-preview.ru.md",
-      "sha256": "9d8da9f2b72b5d39cd6a9dc9a7d6e4c212c72bec1f1f8850c16db11ce7f31d93"
+      "sha256": "37ec75776d894bb85f5613055697747f37a7e8938846bce94f73bead928e9458"
     },
     "docs/client-checks.ru.md": {
       "source": "docs/client-checks.ru.md",
-      "sha256": "1d5033f67a3fa745539bd1da3f5c3b4ba026f1535137f437f569fb90d5cf59b1"
+      "sha256": "7f09f6ce90ecce4368ae49f3a66f274dac7d7824f567f4818c178cb0e90bdd34"
     },
     "docs/installation.ru.md": {
       "source": "docs/installation.ru.md",
-      "sha256": "e3af85e77d0b3b18e2b5f5d073b8d6f3506e7c750b6bc3912d9c9b719cb6df8d"
+      "sha256": "ffb84c053b9dc94a9361ae4b329327e0101b604288e3603c7e0cb6d3465906f4"
     },
     "docs/licensing.ru.md": {
       "source": "docs/licensing.ru.md",
-      "sha256": "8df5bc61a1058d51105bbf0c3340f098c6254459f279153a01ce2b35610245a8"
+      "sha256": "0c016640035e74c90f8e9540f20730622b3ad5fd34fd2c74208af6e27c573813"
     },
     "docs/migration.ru.md": {
       "source": "docs/migration.ru.md",
-      "sha256": "b365fd0a809a214c60469551d05056c305455b8fd1371fbb13c77127a114e473"
+      "sha256": "4476bff315e805b3b8731db3c03d1ccc85c591508967972c20facf3e6f4f6c13"
     },
     "docs/skill-resources.ru.md": {
       "source": "docs/skill-resources.ru.md",

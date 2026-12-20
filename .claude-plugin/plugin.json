@@ -2,6 +2,5 @@
   "name": "human-workflow",
   "displayName": "Human-workflow-v0.0.7",
   "version": "0.0.7",
-  "description": "Test preview of exact step packets and task accompaniment with paired English/Russian instructions and a private external profile.",
-  "license": "Apache-2.0"
+  "description": "Test preview of exact step packets and task accompaniment with paired English/Russian instructions and a private external profile."
 }

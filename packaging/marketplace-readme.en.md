@@ -6,4 +6,4 @@ This optional marketplace contains the same `human-workflow` plugin, version `0.
 
 See the plugin README (`plugins/human-workflow/README.en.md`) and check scope (`plugins/human-workflow/docs/client-checks.en.md`). The marketplace identifier is retained for compatibility. Updating it must not alter the external private profile. Extracting a directory does not establish client installation or an upgrade.
 
-The separate preview catalog keeps its legacy name `workflow-preview-i04`; the repository catalog is `workflow-tools`. The plugin is Apache-2.0 licensed. This candidate is not published or host-installed by the build.
+The separate preview catalog keeps its legacy name `workflow-preview-i04`; the repository catalog is `workflow-tools`. This candidate is not published or host-installed by the build.

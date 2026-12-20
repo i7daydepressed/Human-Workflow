@@ -8,7 +8,7 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
     "../examples/case-a.md": {
@@ -91,10 +91,6 @@
       "source": "locales/en/md-word/workflow.md",
       "sha256": "da1786acffb56724231452b0c413ac3ab2d5a61f2ad256cd7b6862de6a06061f"
     },
-    "LICENSE": {
-      "source": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
     "assets/word/base.docx": {
       "source": "shared/assets/word/base.docx",
       "sha256": "5c021525adacd92134feef244ef6ec1576e55484ee50d5316087612374a5ba61"
@@ -109,23 +105,23 @@
     },
     "docs/claude-preview.en.md": {
       "source": "docs/claude-preview.en.md",
-      "sha256": "630cce8df0ebae9045345634c7f0c405de902d9739cb5abe8db2df0dc3ace81f"
+      "sha256": "52ab4cfde9880e0720b9318a4ecc03e5fea7067de01905d179598e83d33723cd"
     },
     "docs/client-checks.en.md": {
       "source": "docs/client-checks.en.md",
-      "sha256": "1c344ee0eb40b2ce1eecff4d5efc2da1871963fbeb591617e8fe03aa724af2ba"
+      "sha256": "073b3a645aeff0631ec72ba2ffe7c4e1fa12048981d8fbc627e22e59ac32be7d"
     },
     "docs/installation.en.md": {
       "source": "docs/installation.en.md",
-      "sha256": "e70975e0f127b310b6521c4c87981741f871eeb7190ebd2106ca24cdec532a0f"
+      "sha256": "2fb061cc535195ce02e44413dee4e84a4aec610b39ee4763348ac5cfa00cc25d"
     },
     "docs/licensing.en.md": {
       "source": "docs/licensing.en.md",
-      "sha256": "da44b44941439cae0aa0fabb78b7273a90378a44ce5b5300146bb404e5906de3"
+      "sha256": "eabf6a3166030076fd08620b7ca71b92bddfd7791fceea077ba38927c2b205d0"
     },
     "docs/migration.en.md": {
       "source": "docs/migration.en.md",
-      "sha256": "0e01ae92b82a1e1bb8a5a457cf7bccb9cecc0d36c2b0bc6687b3e87f3775978f"
+      "sha256": "e15a14747575fa4ca212ca55acd6b8b99191f0eb93d50eafa8614e2dc364d75b"
     },
     "docs/profile.en.md": {
       "source": "docs/profile.en.md",

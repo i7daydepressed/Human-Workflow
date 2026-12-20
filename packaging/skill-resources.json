@@ -5,7 +5,7 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "canonical_roots": [
     "locales/",
@@ -14,49 +14,45 @@
   ],
   "policy": "Edit canonical sources; regenerate skill-local copies. No private profiles or task files.",
   "files": {
-    "skills/human-step/resources/LICENSE": {
-      "source": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
     "skills/human-step/resources/docs/claude-preview.en.md": {
       "source": "docs/claude-preview.en.md",
-      "sha256": "9af3a7da98336c7c753b4c7a0eaac75f80aec6b8ffa027c9a8655a8fb811e1c0"
+      "sha256": "52ab4cfde9880e0720b9318a4ecc03e5fea7067de01905d179598e83d33723cd"
     },
     "skills/human-step/resources/docs/claude-preview.ru.md": {
       "source": "docs/claude-preview.ru.md",
-      "sha256": "1699129d8a6c59a6455a58b79bda658746870655c104bba784e808a7c283a98b"
+      "sha256": "340d6f7f32caa65c8fc2a1b5f64f58973d033dd78f2e385de8e84d0221d1d6a7"
     },
     "skills/human-step/resources/docs/client-checks.en.md": {
       "source": "docs/client-checks.en.md",
-      "sha256": "1c344ee0eb40b2ce1eecff4d5efc2da1871963fbeb591617e8fe03aa724af2ba"
+      "sha256": "073b3a645aeff0631ec72ba2ffe7c4e1fa12048981d8fbc627e22e59ac32be7d"
     },
     "skills/human-step/resources/docs/client-checks.ru.md": {
       "source": "docs/client-checks.ru.md",
-      "sha256": "1d5033f67a3fa745539bd1da3f5c3b4ba026f1535137f437f569fb90d5cf59b1"
+      "sha256": "7f09f6ce90ecce4368ae49f3a66f274dac7d7824f567f4818c178cb0e90bdd34"
     },
     "skills/human-step/resources/docs/installation.en.md": {
       "source": "docs/installation.en.md",
-      "sha256": "8b6e563bf3934be9060c64cb0afd80cf99677833c722593e0e269dd72b2a7074"
+      "sha256": "f231e9997f16e54970be368d0bbba2165b613f79eeae4c7cebfef28653e7d2f3"
     },
     "skills/human-step/resources/docs/installation.ru.md": {
       "source": "docs/installation.ru.md",
-      "sha256": "c5f79c592c5f1aab1628caf1510fb1d5d0b14f29d84fd57725e8db33367b6a47"
+      "sha256": "7b1c21182134bc7ccfc935d2c79cb5d67c6bad674c02871b317f0c319739796f"
     },
     "skills/human-step/resources/docs/licensing.en.md": {
       "source": "docs/licensing.en.md",
-      "sha256": "76783d7cd9ea9afafbdb7d8f7f7896e1a8019e66d2c88f109db7ed36f2f30528"
+      "sha256": "eabf6a3166030076fd08620b7ca71b92bddfd7791fceea077ba38927c2b205d0"
     },
     "skills/human-step/resources/docs/licensing.ru.md": {
       "source": "docs/licensing.ru.md",
-      "sha256": "9baa515456b2685eba53d1ffbb9c9a61696da4e9f0c93e7552f7e20d5e7ac4c2"
+      "sha256": "a9d9414c6d8574c103221d31bdf2610a827d3274c568163f52d1d96792192d99"
     },
     "skills/human-step/resources/docs/migration.en.md": {
       "source": "docs/migration.en.md",
-      "sha256": "6f3bbb7799cd7ab0bc2452ae9850d826eeb201295714a20a8c237d2f0b500f83"
+      "sha256": "e15a14747575fa4ca212ca55acd6b8b99191f0eb93d50eafa8614e2dc364d75b"
     },
     "skills/human-step/resources/docs/migration.ru.md": {
       "source": "docs/migration.ru.md",
-      "sha256": "cbcc854fdfd677d0e263cef2e9f5344e6c9505f13f236aaf459f33804d63dc20"
+      "sha256": "51f87cea1b3b195eb6efb5a356d8cfac7eb9bb9b95a778ae50ec756c507e37c5"
     },
     "skills/human-step/resources/docs/profile.en.md": {
       "source": "docs/profile.en.md",
@@ -330,49 +326,45 @@
       "source": "shared/templates/ru/task-state.md",
       "sha256": "5f14bd1602753af00581669db6c5588ffd60a79a80690fb64a5950f75d419210"
     },
-    "skills/md-word/resources/LICENSE": {
-      "source": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
     "skills/md-word/resources/docs/claude-preview.en.md": {
       "source": "docs/claude-preview.en.md",
-      "sha256": "9af3a7da98336c7c753b4c7a0eaac75f80aec6b8ffa027c9a8655a8fb811e1c0"
+      "sha256": "696e5916f0cc99b12521edbfb5827fe853119794770b652c3ee997c6fcd7a2c3"
     },
     "skills/md-word/resources/docs/claude-preview.ru.md": {
       "source": "docs/claude-preview.ru.md",
-      "sha256": "1699129d8a6c59a6455a58b79bda658746870655c104bba784e808a7c283a98b"
+      "sha256": "340d6f7f32caa65c8fc2a1b5f64f58973d033dd78f2e385de8e84d0221d1d6a7"
     },
     "skills/md-word/resources/docs/client-checks.en.md": {
       "source": "docs/client-checks.en.md",
-      "sha256": "1c344ee0eb40b2ce1eecff4d5efc2da1871963fbeb591617e8fe03aa724af2ba"
+      "sha256": "073b3a645aeff0631ec72ba2ffe7c4e1fa12048981d8fbc627e22e59ac32be7d"
     },
     "skills/md-word/resources/docs/client-checks.ru.md": {
       "source": "docs/client-checks.ru.md",
-      "sha256": "1d5033f67a3fa745539bd1da3f5c3b4ba026f1535137f437f569fb90d5cf59b1"
+      "sha256": "7f09f6ce90ecce4368ae49f3a66f274dac7d7824f567f4818c178cb0e90bdd34"
     },
     "skills/md-word/resources/docs/installation.en.md": {
       "source": "docs/installation.en.md",
-      "sha256": "8b6e563bf3934be9060c64cb0afd80cf99677833c722593e0e269dd72b2a7074"
+      "sha256": "f83d33d8553b50cc8c137adc993f9d40ba212c63ae7edb783bf48e4a3b753bd7"
     },
     "skills/md-word/resources/docs/installation.ru.md": {
       "source": "docs/installation.ru.md",
-      "sha256": "c5f79c592c5f1aab1628caf1510fb1d5d0b14f29d84fd57725e8db33367b6a47"
+      "sha256": "7b1c21182134bc7ccfc935d2c79cb5d67c6bad674c02871b317f0c319739796f"
     },
     "skills/md-word/resources/docs/licensing.en.md": {
       "source": "docs/licensing.en.md",
-      "sha256": "76783d7cd9ea9afafbdb7d8f7f7896e1a8019e66d2c88f109db7ed36f2f30528"
+      "sha256": "b46c03f0f7bef4fc337340da8f470517fbe51753a893184f19abbcdf187063e0"
     },
     "skills/md-word/resources/docs/licensing.ru.md": {
       "source": "docs/licensing.ru.md",
-      "sha256": "9baa515456b2685eba53d1ffbb9c9a61696da4e9f0c93e7552f7e20d5e7ac4c2"
+      "sha256": "a9d9414c6d8574c103221d31bdf2610a827d3274c568163f52d1d96792192d99"
     },
     "skills/md-word/resources/docs/migration.en.md": {
       "source": "docs/migration.en.md",
-      "sha256": "6f3bbb7799cd7ab0bc2452ae9850d826eeb201295714a20a8c237d2f0b500f83"
+      "sha256": "c5f45461578743c718477cf45131b810056fc2dc6fe312613682c5561cedb2cb"
     },
     "skills/md-word/resources/docs/migration.ru.md": {
       "source": "docs/migration.ru.md",
-      "sha256": "cbcc854fdfd677d0e263cef2e9f5344e6c9505f13f236aaf459f33804d63dc20"
+      "sha256": "51f87cea1b3b195eb6efb5a356d8cfac7eb9bb9b95a778ae50ec756c507e37c5"
     },
     "skills/md-word/resources/docs/profile.en.md": {
       "source": "docs/profile.en.md",

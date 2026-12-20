@@ -8,12 +8,12 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
     "../SKILL.md": {
       "source": "skills/enhance-image-quality/SKILL.md",
-      "sha256": "981d8cd74201fc6e58e0d0f5768b5a300aa08b0b5e5c0779ee8d5f60e3d9a6e6"
+      "sha256": "1710f2c1e6549deb6ed9d465bf8d7cee7f9567b3eab523464da6343b607e6528"
     },
     "../agents/openai.yaml": {
       "source": "skills/enhance-image-quality/agents/openai.yaml",
@@ -34,10 +34,6 @@
     "../references/preserve-colors.md": {
       "source": "skills/enhance-image-quality/references/preserve-colors.md",
       "sha256": "fd6e0c7fef96c706bf9bdbecccb492f6d073cf44a877b201857e6282d67e1250"
-    },
-    "LICENSE": {
-      "source": "skills/enhance-image-quality/resources/LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "../scripts/prepare_request.py": {
       "source": "skills/enhance-image-quality/scripts/prepare_request.py",

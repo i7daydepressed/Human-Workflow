@@ -1,5 +1,4 @@
 {
-  "LICENSE": "LICENSE",
   "README.en.md": "README.en.md",
   "README.md": "README.md",
   "README.ru.md": "README.ru.md",
@@ -121,7 +120,6 @@
   "shared/templates/ru/task-state.md": "shared/templates/ru/task-state.md",
   "skills/human-step/SKILL.md": "skills/human-step/SKILL.md",
   "skills/human-step/agents/openai.yaml": "skills/human-step/agents/openai.yaml",
-  "skills/human-step/resources/LICENSE": "skills/human-step/resources/LICENSE",
   "skills/human-step/resources/docs/claude-preview.en.md": "skills/human-step/resources/docs/claude-preview.en.md",
   "skills/human-step/resources/docs/claude-preview.ru.md": "skills/human-step/resources/docs/claude-preview.ru.md",
   "skills/human-step/resources/docs/client-checks.en.md": "skills/human-step/resources/docs/client-checks.en.md",

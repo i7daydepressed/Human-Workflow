@@ -61,8 +61,8 @@ class PortablePlugin(unittest.TestCase):
             self.assertEqual(manifest['name'], 'human-workflow')
             self.assertEqual(manifest['version'], '0.0.7')
             self.assertTrue(manifest['$schema'].endswith('/1.0.0/plugin.schema.json'))
-            self.assertEqual(manifest['license'], 'Apache-2.0')
-            for name in ['LICENSE', 'docs/licensing.en.md', 'docs/licensing.ru.md']:
+            self.assertNotIn('license', manifest)
+            for name in ['docs/licensing.en.md', 'docs/licensing.ru.md']:
                 self.assertEqual(archive.read(name), (source / name).read_bytes())
             for key in ['author', 'repository', 'mcpServers', 'skills']:
                 self.assertNotIn(key, manifest)
@@ -72,11 +72,10 @@ class PortablePlugin(unittest.TestCase):
             self.assertEqual(recorded['package']['name'], 'human-workflow')
             self.assertEqual(recorded['package']['version'], '0.0.7')
             self.assertEqual(recorded['package']['display_name'], 'Human-workflow-v0.0.7')
-            self.assertEqual(recorded['license'], 'Apache-2.0')
+            self.assertNotIn('license', recorded)
             self.assertEqual(recorded['package']['source_sha256'],
                              hashlib.sha256(archive.read('plugin.json')).hexdigest())
-            for skill in ('human-step', 'md-word'):
-                self.assertEqual(archive.read('skills/' + skill + '/resources/LICENSE'), archive.read('LICENSE'))
+            self.assertFalse(any(Path(n).name == 'LICENSE' for n in archive.namelist()))
             self.assertFalse(any(Path(n).name in ('COMMERCIAL-LICENSE.md', 'COMMERCIAL-LICENSE.ru.md')
                                  for n in archive.namelist()))
             for target, origin in mapping.items():

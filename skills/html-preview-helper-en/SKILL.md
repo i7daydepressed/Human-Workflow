@@ -1,7 +1,6 @@
 ---
 name: html-preview-helper-en
 description: "Creates HTML views for reviewing interfaces, explaining operations, comparing results, and exploring materials. Chooses useful interactions, accounts for the viewing environment, and reuses ready-made presets."
-license: Apache-2.0
 ---
 
 # HTML Preview Helper — EN

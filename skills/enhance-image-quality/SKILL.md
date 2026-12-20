@@ -1,7 +1,6 @@
 ---
 name: enhance-image-quality
 description: Enhance an existing character image while preserving its frame, design and rendering style. Use for requests such as "improve the quality", "make it clearer", "clean up artifacts", and enhancement with color accents in the hair. Follow the general enhancement guide and choose one of two hair strategies. If the user has not already made the choice, always clarify whether the hair palette must be strictly preserved and wait for an answer before editing.
-license: Apache-2.0
 ---
 
 # Character image enhancement

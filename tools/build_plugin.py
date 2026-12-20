@@ -51,17 +51,14 @@ def payload(root):
         raise ValueError('Expected stable plugin identity and canonical manifest/version agreement')
     if manifest.get('$schema') != 'https://agent-plugins.org/schemas/1.0.0/plugin.schema.json':
         raise ValueError('Expected the portable Agent Plugins manifest')
-    if set(manifest) != {'$schema', 'name', 'version', 'description', 'extensions', 'license'}:
+    if set(manifest) != {'$schema', 'name', 'version', 'description', 'extensions'}:
         raise ValueError('Unexpected identity or service metadata in the preview manifest')
-    if manifest['license'] != 'Apache-2.0':
-        raise ValueError('Expected the owner-selected Apache-2.0 license')
     entries = sorted(n for n in files if n.startswith('skills/') and n.endswith('/SKILL.md'))
     if entries != ['skills/human-step/SKILL.md', 'skills/md-word/SKILL.md']:
         raise ValueError('Expected exactly two workflow entrypoints')
     files['PACKAGE-MANIFEST.json'] = encoded({
         'kind': 'portable_plugin_preview', 'stage': json.loads(source['packaging/contracts.json'])['stage'],
         'package': json.loads(source['packaging/skill-resources.json'])['package'],
-        'license': manifest['license'],
         'identity_status': 'Stable technical name; candidate version/display from canonical plugin.json',
         'host_installation_verified': False, 'published': False,
         'files': provenance})
