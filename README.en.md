@@ -139,6 +139,6 @@ Core helpers use Python's standard library; optional cover composition requires 
 
 ## License
 
-Publisher-controlled material in candidate `0.0.7` is provided under [Apache License 2.0](LICENSE), to the extent the publisher may license it. Commercial use is permitted on those terms without a separate paid license or seat limit. Preserve applicable third-party licenses/notices; the license does not cover user profiles, personal originals, or task outputs merely because the plugin handles them. Earlier releases retain their historical licensing. [Scope and obligations](docs/licensing.en.md).
+No public license is specified for the current branch. This does not change the terms of previously released versions or separately licensed third-party material.
 
 For contributors: [canonical sources and generated resources](docs/skill-resources.en.md).

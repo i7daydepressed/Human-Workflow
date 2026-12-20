@@ -1,6 +1,6 @@
 # Client evidence — I07 candidate
 
-Updated 2026-10-27. The local candidate is `human-workflow` `0.0.7`, displayed as Human-workflow-v0.0.7, licensed Apache-2.0. It is based on reviewed commit `52f692850ddcd10594697b40377bedfa55550354`. This implementation does not publish, install, or migrate the candidate. Earlier published I06 and its prior licensing are historical evidence, not current Apache-candidate results.
+Updated 2026-10-27. The local candidate is `human-workflow` `0.0.7`, displayed as Human-workflow-v0.0.7. It is based on reviewed commit `52f692850ddcd10594697b40377bedfa55550354`. This implementation does not publish, install, or migrate the candidate. Earlier published I06 and its prior licensing are historical evidence, not current Apache-candidate results.
 
 I07 changes revision-bound Markdown approval, same-agent role inference, task-level no-cover, early persistence/authority reconciliation, write preflights and identity diagnostics. Mechanical tests/builds establish only their actual checked scope; new results must be recorded from the changed candidate after execution, not copied from the I06 count below. No real client behavior or migration is established by source or archive inspection.
 

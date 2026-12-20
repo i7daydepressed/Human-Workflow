@@ -33,9 +33,8 @@ class ClaudePreview(unittest.TestCase):
             self.assertNotIn('author', m)
             self.assertEqual(m['version'], '0.0.7')
             self.assertEqual(m['displayName'], 'Human-workflow-v0.0.7')
-            self.assertEqual(m['license'], 'Apache-2.0')
-            self.assertEqual(m['license'], json.loads((ROOT / 'plugin.json').read_text())['license'])
-            for name in ['LICENSE', 'docs/licensing.en.md', 'docs/licensing.ru.md']:
+            self.assertNotIn('license', m)
+            for name in ['docs/licensing.en.md', 'docs/licensing.ru.md']:
                 self.assertEqual(z.read(name), (ROOT / name).read_bytes())
             self.assertNotIn('plugin.json', z.namelist())
             p = json.loads(z.read('PACKAGE-MANIFEST.json'))
@@ -44,11 +43,10 @@ class ClaudePreview(unittest.TestCase):
             self.assertEqual(p['package']['version'], m['version'])
             self.assertEqual(p['package']['display_name'], m['displayName'])
             self.assertEqual(p['base_package_version'], m['version'])
-            self.assertEqual(p['license'], 'Apache-2.0')
+            self.assertNotIn('license', p)
             self.assertFalse(p['installed'])
             self.assertFalse(p['published'])
-            for skill in ('human-step', 'md-word'):
-                self.assertEqual(z.read('skills/' + skill + '/resources/LICENSE'), z.read('LICENSE'))
+            self.assertFalse(any(Path(n).name == 'LICENSE' for n in z.namelist()))
             self.assertFalse(any(Path(n).name in ('COMMERCIAL-LICENSE.md', 'COMMERCIAL-LICENSE.ru.md')
                                  for n in z.namelist()))
             self.assertEqual(len([n for n in z.namelist() if n.endswith('/SKILL.md')]), 2)

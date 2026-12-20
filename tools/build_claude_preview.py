@@ -32,17 +32,16 @@ def claude_payload(root):
     canonical = json.loads(source['plugin.json'])
     package = json.loads(source['packaging/skill-resources.json'])['package']
     manifest = json.loads(files['.claude-plugin/plugin.json'])
-    if (set(manifest) != {'name', 'displayName', 'version', 'description', 'license'}
+    if (set(manifest) != {'name', 'displayName', 'version', 'description'}
             or manifest['name'] != identity or manifest['version'] != canonical['version']
             or manifest['displayName'] != package['display_name']
-            or manifest['license'] != canonical['license']
             or not all(isinstance(v, str) and v for v in manifest.values())):
-        raise ValueError('Expected Claude identity/version/license agreement with canonical plugin.json')
+        raise ValueError('Expected Claude identity/version agreement with canonical plugin.json')
     files['PACKAGE-MANIFEST.json'] = encoded({
         'kind': 'claude_plugin_preview', 'stage': json.loads(source['packaging/contracts.json'])['stage'],
         'base_package_version': canonical['version'], 'package': package,
         'claude_host_validation': 'not run', 'installed': False, 'published': False,
-        'public_identity': package['display_name'], 'license': manifest['license'],
+        'public_identity': package['display_name'],
         'commercial_sales_open': False, 'files': provenance})
     return files
 

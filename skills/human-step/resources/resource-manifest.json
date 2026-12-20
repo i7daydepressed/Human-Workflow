@@ -8,52 +8,48 @@
     "version": "0.0.7",
     "display_name": "Human-workflow-v0.0.7",
     "source": "plugin.json",
-    "source_sha256": "074a2ebdf34548ca2ecc59226132ad0c0b000aa507a28f8c5cb4ab917a0e9ce2"
+    "source_sha256": "24f25e5a403a012833b885ec5a50232e2a71832c54ce56d7babaf919e3332786"
   },
   "files": {
-    "LICENSE": {
-      "source": "LICENSE",
-      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
-    },
     "docs/claude-preview.en.md": {
       "source": "docs/claude-preview.en.md",
-      "sha256": "9af3a7da98336c7c753b4c7a0eaac75f80aec6b8ffa027c9a8655a8fb811e1c0"
+      "sha256": "696e5916f0cc99b12521edbfb5827fe853119794770b652c3ee997c6fcd7a2c3"
     },
     "docs/claude-preview.ru.md": {
       "source": "docs/claude-preview.ru.md",
-      "sha256": "1699129d8a6c59a6455a58b79bda658746870655c104bba784e808a7c283a98b"
+      "sha256": "340d6f7f32caa65c8fc2a1b5f64f58973d033dd78f2e385de8e84d0221d1d6a7"
     },
     "docs/client-checks.en.md": {
       "source": "docs/client-checks.en.md",
-      "sha256": "1c344ee0eb40b2ce1eecff4d5efc2da1871963fbeb591617e8fe03aa724af2ba"
+      "sha256": "073b3a645aeff0631ec72ba2ffe7c4e1fa12048981d8fbc627e22e59ac32be7d"
     },
     "docs/client-checks.ru.md": {
       "source": "docs/client-checks.ru.md",
-      "sha256": "1d5033f67a3fa745539bd1da3f5c3b4ba026f1535137f437f569fb90d5cf59b1"
+      "sha256": "7f09f6ce90ecce4368ae49f3a66f274dac7d7824f567f4818c178cb0e90bdd34"
     },
     "docs/installation.en.md": {
       "source": "docs/installation.en.md",
-      "sha256": "8b6e563bf3934be9060c64cb0afd80cf99677833c722593e0e269dd72b2a7074"
+      "sha256": "970be6240eee0b0b33d3ddca4fb7862aee659d4ac586d04c59a48eedd1acd1a5"
     },
     "docs/installation.ru.md": {
       "source": "docs/installation.ru.md",
-      "sha256": "c5f79c592c5f1aab1628caf1510fb1d5d0b14f29d84fd57725e8db33367b6a47"
+      "sha256": "04ae002da742d041056cf9222568cc7808060c843985e4bf212d8a31e429d0a0"
     },
     "docs/licensing.en.md": {
       "source": "docs/licensing.en.md",
-      "sha256": "76783d7cd9ea9afafbdb7d8f7f7896e1a8019e66d2c88f109db7ed36f2f30528"
+      "sha256": "b46c03f0f7bef4fc337340da8f470517fbe51753a893184f19abbcdf187063e0"
     },
     "docs/licensing.ru.md": {
       "source": "docs/licensing.ru.md",
-      "sha256": "9baa515456b2685eba53d1ffbb9c9a61696da4e9f0c93e7552f7e20d5e7ac4c2"
+      "sha256": "a9d9414c6d8574c103221d31bdf2610a827d3274c568163f52d1d96792192d99"
     },
     "docs/migration.en.md": {
       "source": "docs/migration.en.md",
-      "sha256": "6f3bbb7799cd7ab0bc2452ae9850d826eeb201295714a20a8c237d2f0b500f83"
+      "sha256": "c5f45461578743c718477cf45131b810056fc2dc6fe312613682c5561cedb2cb"
     },
     "docs/migration.ru.md": {
       "source": "docs/migration.ru.md",
-      "sha256": "cbcc854fdfd677d0e263cef2e9f5344e6c9505f13f236aaf459f33804d63dc20"
+      "sha256": "51f87cea1b3b195eb6efb5a356d8cfac7eb9bb9b95a778ae50ec756c507e37c5"
     },
     "docs/profile.en.md": {
       "source": "docs/profile.en.md",
@@ -125,7 +121,7 @@
     },
     "locales/ru/human-step/references/author.md": {
       "source": "locales/ru/human-step/references/author.md",
-      "sha256": "626cd376fc774893cc5df63423b6fbef4627bb23cb43de5425a0fe19b331b989"
+      "sha256": "812d7a1694a497cdc9c010f417701efe7ed892777552ccdebe0bdf324c9c99e7"
     },
     "locales/ru/human-step/references/code.md": {
       "source": "locales/ru/human-step/references/code.md",
@@ -137,11 +133,11 @@
     },
     "locales/ru/human-step/references/coordination.md": {
       "source": "locales/ru/human-step/references/coordination.md",
-      "sha256": "1722a652a240554a33b6214d654466ad75413e4545b1485acfff5fbf9d71577c"
+      "sha256": "fe8646e919abbcd682fe26513c98dd16de6328b63225b973b635cd2611b8d908"
     },
     "locales/ru/human-step/references/executor.md": {
       "source": "locales/ru/human-step/references/executor.md",
-      "sha256": "2385711cdb9ef4eee695d718119bc3a420bb629fcd7703de47e88eadb31099f7"
+      "sha256": "1a6f5ae1e5f63c939bf39e1b6c7724b099235cee000036694fe5935dc8400022"
     },
     "locales/ru/human-step/references/experience.md": {
       "source": "locales/ru/human-step/references/experience.md",
@@ -165,7 +161,7 @@
     },
     "locales/ru/human-step/workflow.md": {
       "source": "locales/ru/human-step/workflow.md",
-      "sha256": "689bf0bd27236befd28243f1683568c9a27ecdaa18fa1b6e98eeac2124199a29"
+      "sha256": "602b1ca8f10db7fb3c107709b667b007bb254ca5e8d89160e248f43aed2ad984"
     },
     "shared/assets/word/base.docx": {
       "source": "shared/assets/word/base.docx",
